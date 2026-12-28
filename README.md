@@ -68,4 +68,4 @@ node dsh-sci-compute/test/acceptance.mjs
 
 全部通过时最后一行是 `21/21 passed`。里面包括 `x**2` 的不定积分得到 `x**3/3`，奇异矩阵不编造逆矩阵，以及上面几项数值。表面张力的定标点应重新得到斜率 354.44 mV/N。对不上时先改内核，不要改验收措辞。
 
-取舍和作废过的方案写在 `docs/sci-compute.md`。许可证以 `dsh-sci-compute/package.json` 中的 MIT 为准。
+取舍和作废过的方案写在 `docs/sci-compute.md`。许可证为 MITNC-1.0（MIT + NO CLAUDE License），全文见 `LICENSE`，包元数据声明见 `dsh-sci-compute/package.json`。
